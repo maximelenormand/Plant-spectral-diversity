@@ -70,7 +70,7 @@ If you use this code, please cite the following reference:
 
 [1] Lenormand M, Féret JB, Papuga G, Alleaume S & Luque S (2025)
 [Coupling in situ and remote sensing data to assess α- and β-diversity over biogeographic gradients.](https://nsojournals.onlinelibrary.wiley.com/doi/full/10.1111/ecog.07479) 
-*Ecography* 2025, e07479.  
+*Ecography* 2025, e07479. [[arXiv](https://arxiv.org/abs/2404.18485)]  
 
 If you need help, find a bug, want to give me advice or feedback, please contact me!
 
